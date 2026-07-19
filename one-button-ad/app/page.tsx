@@ -5,7 +5,7 @@ export default function Home() {
   return (
     <main>
       <a className="ad-button" href={AD_URL} rel="sponsored noreferrer">
-        MỞ QUẢNG CÁO
+        openads
       </a>
     </main>
   );
